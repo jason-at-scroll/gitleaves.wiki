@@ -17,4 +17,4 @@
 {% endfor %}
 {% endfor %}
 
-## Want Monthwise reports? [Click here!](Monthwise.md)
+## Want Monthwise reports? [Click here!](Monthwise)
