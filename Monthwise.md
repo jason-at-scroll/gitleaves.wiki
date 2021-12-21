@@ -1,12 +1,14 @@
-# Month1
 
-## name1
+## {{ month }}
 
-date1
-date2
-:
-name2
-=====
-:
-## Month2
-:
+{% for name in monthly_leave_names %}
+
+### {{ name }}
+
+{% for date in monthly_leave_dates %}
+
+{{ date }}
+
+{% endfor %}
+
+{% endfor %}
