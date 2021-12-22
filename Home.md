@@ -2,19 +2,14 @@
 
 ## Today
 
-{% for name in today_leaves %}
-- {{name}}
-{% endfor %}
+- Pradhvan Bisht
 
-{% for month, leaves in next_leaves_by_month %}
 
-## {{month}}
+## December
 
 | Date | Name |
 | -----|------|
-{% for date, names in leaves.items() %}
-| {{date.strftime('%d')}} | {{names|join(', ')}} |
-{% endfor %}
-{% endfor %}
+| 23 | Pradhvan Bisht |
+| 24 | Pradhvan Bisht, Mario Jason Braganza |
 
-## Want Monthwise reports? [Click here!](Monthwise)
+### [Leaves, sorted by individuals? Click here!](Monthwise)

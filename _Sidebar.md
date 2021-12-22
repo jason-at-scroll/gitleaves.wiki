@@ -1,5 +1,5 @@
 # Reports
 
-- [Home](Home)
-- [Monthwise Reports](Monthwise)
+- [Home](Home.md)
+- [Monthwise Reports](Monthwise.md)
 
