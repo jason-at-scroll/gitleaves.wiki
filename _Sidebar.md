@@ -1,5 +1,1 @@
-# Reports
-
-- [Home](Home)
-- [Monthwise Reports](Monthwise)
-
+/Users/jess/code/mjbss-gitleaves/gitleaves/templates/ghwiki/_Sidebar.md
